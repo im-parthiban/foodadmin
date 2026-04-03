@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = 'https://foodrestapi-production-7d5e.up.railway.app/api/foods';
+const API_URL = 'https://foodrestapi-production-75fe.up.railway.app/api/foods';
 
 export const addFood = async (foodData, image) => {
     const formData = new FormData();
